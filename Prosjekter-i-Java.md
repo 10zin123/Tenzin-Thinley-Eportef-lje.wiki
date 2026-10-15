@@ -1,1 +1,1 @@
-Vi har nå en stor mappe oppgave virker som eksamen vår. Denne mappe oppgaven innebærer at vi skal lage en simulator gjennom objekt orientert programmering
+Vi har en stor mappe opppgave som virker som eksamen vår. Denne mappe oppgaven innebærer at vi skal lage en simulator gjennom objekt orientert programmering
