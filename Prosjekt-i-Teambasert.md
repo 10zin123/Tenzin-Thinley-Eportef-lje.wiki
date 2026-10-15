@@ -1,0 +1,3 @@
+I Teambasert har vi gjort ulike prosjekter som bygger på hverandre, det gikk fra at lego bilen vår skulle ta en sving til at den skal følge en svart linje bane som skjærer i hverandre for å forvirre lego bilen og sensorene.
+
+Vi lærte å bygge lego design som passer for prosjektene, deretter programmering som er tilpasset og følger kriteriene for oppgaven. Programmering språket i lego spike er lik python og hjelper oss med å lære python bedre på en gøy måte.
