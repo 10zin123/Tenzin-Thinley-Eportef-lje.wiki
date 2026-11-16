@@ -1,0 +1,1 @@
+Jeg opprettet konto på NTNU GitHub og Overleaf. Én på gruppen lager et internt GitHub-prosjekt og inviterer de andre. Fristen var til 28. August. Gjennom denne øvingen fikk jeg bedre kontroll på hvordan Github blir brukt i et felleskap og lærte meg hvordan Overleaf fungerer.
