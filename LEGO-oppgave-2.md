@@ -1,0 +1,1 @@
+I denne oppgaven skulle vi lage en bil robot som startet å kjøre når trykksensoren blir trykket også sier den "Exercise 2" deretter kjører den rundt og stopper eller unngår hindringer med bruk av en avstandsensor, Også slutter den med å si "Exercise Done". Her lærte jeg hvordan man skulle jobbe sammen gjennom å lage designet og programmeringen. 
