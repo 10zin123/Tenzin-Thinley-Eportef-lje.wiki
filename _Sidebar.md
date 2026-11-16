@@ -1,4 +1,4 @@
 - [[Home]]
+- [[Prosjekter i Java]]
 - [[Prosjekter i Teambasert]]
   - [[Øving 1]]
--[[Prosjekter i Java]]
