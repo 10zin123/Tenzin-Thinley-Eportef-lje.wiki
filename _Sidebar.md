@@ -2,3 +2,8 @@
 - [[Prosjekter i Java]]
 - [[Prosjekter i Teambasert]]
   - [[Øving 1]]
+  - [[LEGO-oppgave 2]]
+  - [[LEGO-oppgave 3]]
+  - [[LEGO-oppgave 4]]
+  - [[Datamaskin Arkitektur]]
+  - [[Prosjektplan]]
