@@ -1,0 +1,1 @@
+Vi fikk en ide om en robot som kan sortere mat etter om den har gått ut på dato, dette tenkte vi var passende fordi det er mye mat som går bort til svinn i Norge hvert år. Vi lagde en prosjektplan for å gjøre det mulig. Gjennom prosjektplanen brukte vi smart-mål og fremdriftplan gjennom Gantt-diagram. Dette gjorde sånn at vi fikk satt ideen vår i plan.
