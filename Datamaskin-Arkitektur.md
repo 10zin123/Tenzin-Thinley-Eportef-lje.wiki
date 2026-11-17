@@ -1,0 +1,1 @@
+Gjennom dette prosjektet lærte vi mer om JVM og hvordan den fungerte, etter det fant vi ut en morsom måte å lære andre om JVM gjennom å forklare crossplatform funksjonen deres gjennom hvordan minecraft funker på de fleste operativ systemer i forhold til andre spill som f.eks. Call of duty
